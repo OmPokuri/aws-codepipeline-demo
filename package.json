@@ -1,0 +1,12 @@
+{
+  "name": "aws-codepipeline-demo",
+  "version": "1.0.0",
+  "description": "Simple application for AWS CodePipeline CI/CD practice",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Running application test...\" && exit 0",
+    "build": "echo \"Build completed successfully\""
+  },
+  "author": "DevOps Practice",
+  "license": "MIT"
+}

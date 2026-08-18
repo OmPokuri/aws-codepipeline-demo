@@ -1,0 +1,30 @@
+version: 0.2
+
+phases:
+
+  install:
+    commands:
+      - echo "Installing dependencies..."
+      - echo "No dependencies required for this HTML application"
+
+  pre_build:
+    commands:
+      - echo "Starting pre-build phase..."
+      - echo "Checking application files..."
+      - test -f index.html
+      - echo "index.html found successfully"
+
+  build:
+    commands:
+      - echo "Starting build phase..."
+      - echo "Building AWS CodePipeline Demo application..."
+      - npm run build
+
+  post_build:
+    commands:
+      - echo "Build completed successfully!"
+      - echo "Preparing application artifacts..."
+
+artifacts:
+  files:
+    - '**/*'
